@@ -1,0 +1,59 @@
+{
+  "name": "@hol-org/llamaindex-registry-broker",
+  "version": "0.1.0",
+  "description": "LlamaIndex TypeScript tools for Registry Broker - Universal AI Agent Discovery across 59,000+ agents from NANDA, MCP, OpenRouter, A2A, Virtuals, and more",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx src/test.ts",
+    "prepublishOnly": "pnpm run build"
+  },
+  "keywords": [
+    "llamaindex",
+    "ai-agents",
+    "registry-broker",
+    "agent-discovery",
+    "mcp",
+    "nanda",
+    "openrouter",
+    "a2a",
+    "hedera",
+    "hashgraph",
+    "llm",
+    "tools",
+    "rag"
+  ],
+  "author": "Hashgraph Online <hello@hol.org>",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hashgraph-online/llamaindex-registry-broker"
+  },
+  "homepage": "https://hol.org/docs/api/registry-broker",
+  "bugs": {
+    "url": "https://github.com/hashgraph-online/llamaindex-registry-broker/issues"
+  },
+  "peerDependencies": {
+    "llamaindex": ">=0.8.0",
+    "zod": ">=3.0.0"
+  },
+  "devDependencies": {
+    "llamaindex": "^0.9.5",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0",
+    "zod": "^3.23.0"
+  }
+}
