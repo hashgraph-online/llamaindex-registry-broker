@@ -51,6 +51,7 @@
     "zod": ">=3.0.0"
   },
   "devDependencies": {
+    "@types/node": "^20.0.0",
     "llamaindex": "^0.9.5",
     "tsx": "^4.19.0",
     "typescript": "^5.5.0",
